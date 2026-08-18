@@ -294,6 +294,94 @@ a { color: inherit; text-decoration: none; }
 .knowledge-drawer header { flex: 0 0 70px; }
 .knowledge-drawer footer { min-height: 70px; flex: 0 0 70px; }
 
+/* Readability pass: consumer service, conversation insights and knowledge base */
+.side-title span { font-size: 15px; }
+.side-title small { font-size: 10px; }
+.side-menu button span { font-size: 13px; }
+.side-menu button small { font-size: 10px; }
+.flow-progress > div:first-child, .flow-progress li { font-size: 11px; }
+.privacy-note strong { font-size: 11px; }
+.privacy-note p { font-size: 10px; line-height: 1.6; }
+.chat-header > div:first-child strong { font-size: 15px; }
+.chat-header > div:first-child p { font-size: 11px; }
+.mode-chip { font-size: 10px; }
+.chat-header button { font-size: 11px; }
+.service-date { font-size: 10px; }
+.message-bubble { font-size: 14px; line-height: 1.7; }
+.source-strip span, .source-strip b { font-size: 10px; }
+.trace-box summary { font-size: 11px; }
+.trace-row { grid-template-columns: 115px 1fr auto; min-height: 39px; font-size: 10px; }
+.trace-row b { font-size: 11px; }
+.typing-indicator { font-size: 11px; }
+.diagnosis-card > div:first-child strong { font-size: 14px; }
+.diagnosis-card > div:first-child small { font-size: 10px; }
+.diagnosis-item { font-size: 12px; }
+.diagnosis-submit { font-size: 11px; }
+.handoff-card strong { font-size: 13px; }
+.handoff-card p, .handoff-card > b { font-size: 10px; line-height: 1.5; }
+.quick-prompts span { font-size: 10px; }
+.quick-prompts button { font-size: 10px; }
+.chat-composer input { font-size: 13px; }
+.chat-composer > span { font-size: 9px; }
+.panel-heading span { font-size: 14px; }
+.panel-heading b { font-size: 9px; }
+.order-product strong { font-size: 13px; }
+.order-product p { font-size: 10px; }
+.order-product span { font-size: 12px; }
+.order-meta div { min-height: 38px; font-size: 10px; }
+.policy-match > span { font-size: 10px; }
+.policy-match strong { font-size: 13px; }
+.policy-match p { font-size: 10px; line-height: 1.5; }
+.policy-match b { font-size: 9px; }
+.expert-route > span, .memory-card > span { font-size: 11px; }
+.expert-route strong { font-size: 11px; }
+.expert-route small, .expert-route b { font-size: 9px; }
+.memory-card p { font-size: 10px; }
+
+.ops-sidebar nav button { font-size: 11px; }
+.ops-toolbar > div:first-child span { font-size: 17px; }
+.ops-toolbar > div:first-child small { font-size: 10px; }
+.ops-toolbar button { font-size: 10px; }
+.panel-search input, .panel-search button { font-size: 11px; }
+.filter-chips button { font-size: 9px; }
+.conversation-item { min-height: 98px; }
+.conversation-item strong { font-size: 12px; }
+.conversation-item time, .conversation-item small { font-size: 9px; }
+.conversation-item p { font-size: 11px; line-height: 1.55; }
+.conversation-detail > header { min-height: 70px; }
+.conversation-detail header strong { font-size: 13px; }
+.conversation-detail header small { font-size: 9px; }
+.detail-summary > span { font-size: 10px; }
+.detail-summary p { font-size: 12px; }
+.detail-summary b { font-size: 9px; }
+.audit-title span { font-size: 13px; }
+.audit-title small { font-size: 9px; }
+.audit-timeline > div { min-height: 72px; }
+.audit-timeline strong { font-size: 12px; }
+.audit-timeline span { font-size: 10px; line-height: 1.5; }
+.audit-timeline time, .audit-footer { font-size: 9px; }
+
+.knowledge-head { min-height: 68px; }
+.knowledge-head strong { font-size: 14px; }
+.knowledge-head span { font-size: 10px; }
+.knowledge-head input, .knowledge-head button { font-size: 11px; }
+.knowledge-table { font-size: 10px; }
+.knowledge-table th { height: 42px; }
+.knowledge-table td { height: 64px; }
+.knowledge-table p strong { font-size: 12px; }
+.knowledge-table p small { font-size: 9px; }
+.knowledge-table em, .publish-status { font-size: 9px; }
+.knowledge-table td:last-child button { font-size: 10px; }
+.knowledge-info strong { font-size: 11px; }
+.knowledge-info span { font-size: 10px; }
+.knowledge-drawer header small { font-size: 10px; }
+.knowledge-drawer label { font-size: 11px; }
+.knowledge-drawer input, .knowledge-drawer textarea { font-size: 12px; }
+.drawer-tip strong { font-size: 11px; }
+.drawer-tip span { font-size: 10px; }
+.knowledge-drawer footer button { font-size: 11px; }
+.toast-message { font-size: 11px; }
+
 @media (max-width: 1120px) {
   .hero-section { grid-template-columns: 1fr 1fr; gap: 35px; padding-left: 45px; padding-right: 45px; }
   .service-layout { grid-template-columns: 180px minmax(500px, 1fr); }.order-panel { display: none; }
